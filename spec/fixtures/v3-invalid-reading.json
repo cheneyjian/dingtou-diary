@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "entries": [
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "category": "reading",
+      "occurredAt": "2026-12-01T03:00:00.000Z",
+      "timeZoneID": "UTC",
+      "note": "普通日记",
+      "durationMinutes": null,
+      "createdAt": "2026-12-01T03:00:00.000Z",
+      "updatedAt": "2026-12-01T03:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "category": "exercise",
+      "occurredAt": "2026-12-01T04:00:00.000Z",
+      "timeZoneID": "UTC",
+      "note": "交替训练",
+      "durationMinutes": null,
+      "createdAt": "2026-12-01T04:00:00.000Z",
+      "updatedAt": "2026-12-01T04:00:00.000Z",
+      "workout": {
+        "sets": [
+          {
+            "exerciseID": "benchPress",
+            "reps": 8,
+            "weightGrams": 35000
+          },
+          {
+            "exerciseID": "row",
+            "reps": 10,
+            "weightGrams": null
+          },
+          {
+            "exerciseID": "benchPress",
+            "reps": 6,
+            "weightGrams": 37500
+          }
+        ]
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "category": "reading",
+      "occurredAt": "2026-12-02T03:00:00.123Z",
+      "timeZoneID": "UTC",
+      "note": "读到春末",
+      "durationMinutes": 20,
+      "createdAt": "2026-12-02T03:00:00.123Z",
+      "updatedAt": "2026-12-02T03:00:00.123Z",
+      "reading": {
+        "bookID": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "title": "小城四季",
+        "roundID": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+        "roundStartedAt": "2026-12-02T03:00:00.123Z",
+        "position": {
+          "unit": "page",
+          "value": "42"
+        },
+        "finished": false
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "category": "reading",
+      "occurredAt": "2026-12-03T03:00:00.000Z",
+      "timeZoneID": "UTC",
+      "note": "读完冬篇",
+      "durationMinutes": 20,
+      "createdAt": "2026-12-03T03:00:00.000Z",
+      "updatedAt": "2026-12-03T03:00:00.000Z",
+      "reading": {
+        "bookID": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "title": "小城四季",
+        "roundID": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+        "roundStartedAt": "2026-12-02T03:00:00.123Z",
+        "position": {
+          "unit": "percent",
+          "value": "101"
+        },
+        "finished": true
+      }
+    }
+  ]
+}

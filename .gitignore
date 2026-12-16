@@ -1,0 +1,43 @@
+.DS_Store
+.env
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+**/xcuserdata/
+**/DerivedData/
+**/.gradle/
+**/.dart_tool/
+**/build/
+**/local.properties
+**/.idea/
+*.xcuserstate
+
+# Personal signing and local configuration
+.env.*
+!.env.example
+*.p8
+*.pem
+*.key
+*.pfx
+*.provisionprofile
+key.properties
+keystore.properties
+
+# Journal exports and on-device databases
+定投日记*.json
+*.store
+*.store-*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Local build and test output
+*.xcresult/
+*.xcarchive/
+*.ipa
+*.apk
+*.aab
+*.log
+__pycache__/

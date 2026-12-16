@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "category": "family",
+      "occurredAt": "2026-12-06T15:59:00.000Z",
+      "timeZoneID": "Asia/Shanghai",
+      "note": "周日夜里一起散步。",
+      "durationMinutes": null,
+      "createdAt": "2026-12-06T15:59:00.000Z",
+      "updatedAt": "2026-12-06T15:59:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "category": "family",
+      "occurredAt": "2026-12-06T15:59:00.000Z",
+      "timeZoneID": "Asia/Shanghai",
+      "note": "周日夜里一起散步。",
+      "durationMinutes": null,
+      "createdAt": "2026-12-06T15:59:00.000Z",
+      "updatedAt": "2026-12-06T15:59:00.000Z"
+    }
+  ]
+}

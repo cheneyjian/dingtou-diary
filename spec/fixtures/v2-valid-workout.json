@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 2,
+  "entries": [
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "category": "exercise",
+      "occurredAt": "2026-12-01T04:00:00.000Z",
+      "timeZoneID": "UTC",
+      "note": "交替训练",
+      "durationMinutes": null,
+      "createdAt": "2026-12-01T04:00:00.000Z",
+      "updatedAt": "2026-12-01T04:00:00.000Z",
+      "workout": {
+        "sets": [
+          {
+            "exerciseID": "benchPress",
+            "reps": 8,
+            "weightGrams": 35000
+          },
+          {
+            "exerciseID": "row",
+            "reps": 10,
+            "weightGrams": null
+          },
+          {
+            "exerciseID": "benchPress",
+            "reps": 6,
+            "weightGrams": 37500
+          }
+        ]
+      }
+    }
+  ]
+}
